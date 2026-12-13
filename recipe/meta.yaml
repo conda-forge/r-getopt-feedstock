@@ -4,7 +4,7 @@
 
 package:
   name: r-getopt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: getopt_{{ version }}.tar.gz
@@ -17,7 +17,7 @@ source:
 
 build:
   noarch: generic
-  number: 0
+  number: 1
 
 
   rpaths:
